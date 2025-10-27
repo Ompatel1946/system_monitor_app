@@ -1,0 +1,4 @@
+psutil>=5.9.0
+GPUtil>=1.4.0
+PyQt5>=5.15.9
+pyqtgraph>=0.13.4
